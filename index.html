@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '813987664540350');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=813987664540350&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>簡訊設計｜行銷社群編輯 招募中</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Bebas+Neue&display=swap');
+
+  :root {
+    --blue: #1565E6;
+    --blue-dark: #0D47C4;
+    --blue-light: #2979FF;
+    --white: #FFFFFF;
+    --off-white: #F0F4FF;
+    --gray: #8899BB;
+    --accent: #FFD600;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--white);
+    color: #0D1A33;
+    max-width: 480px;
+    margin: 0 auto;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--blue);
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 56px 28px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .hero-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--accent);
+    color: #0D1A33;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 7px; height: 7px;
+    background: #0D1A33;
+    border-radius: 50%;
+    animation: blink 1.2s infinite;
+  }
+
+  @keyframes blink {
+    0%,100% { opacity: 1; }
+    50% { opacity: 0.2; }
+  }
+
+  .hero-title {
+    font-size: clamp(32px, 9vw, 44px);
+    font-weight: 900;
+    line-height: 1.2;
+    color: var(--white);
+    margin-bottom: 20px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+
+  .hero-title em {
+    font-style: normal;
+    color: var(--accent);
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.82);
+    margin-bottom: 36px;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+
+  .cta-btn {
+    display: block;
+    width: 100%;
+    background: var(--white);
+    color: var(--blue);
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    text-align: center;
+    padding: 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    animation: fadeUp 0.6s 0.4s ease both;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+  }
+
+  .cta-btn:active { transform: scale(0.97); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(22px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 52px 28px; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--blue);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #3A4A6A;
+  }
+
+  /* ── WHAT YOU DO ── */
+  .what {
+    background: var(--off-white);
+    border-radius: 24px;
+    margin: 0 16px;
+    padding: 36px 24px;
+  }
+
+  .task-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+  }
+
+  .task-list li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    font-size: 14px;
+    line-height: 1.65;
+    color: #2A3A5A;
+  }
+
+  .task-icon {
+    flex-shrink: 0;
+    width: 32px; height: 32px;
+    background: var(--blue);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    margin-top: 1px;
+  }
+
+  /* ── BRAND IMAGE BLOCK ── */
+  .brand-block {
+    padding: 0 0 52px;
+  }
+
+  .brand-img {
+    width: 100%;
+    display: block;
+    border-radius: 0;
+  }
+
+  .brand-caption {
+    padding: 28px 28px 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #3A4A6A;
+  }
+
+  /* ── PAY ── */
+  .pay-section {
+    background: var(--blue);
+    margin: 0;
+    border-radius: 0;
+    padding: 52px 28px;
+    color: white;
+  }
+
+  .pay-section .section-label { color: var(--accent); }
+  .pay-section h2 { color: white; }
+  .pay-section p { color: rgba(255,255,255,0.78); }
+
+  .pay-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 24px;
+  }
+
+  .pay-card {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px;
+    padding: 18px 14px;
+  }
+
+  .pay-card .num {
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 4px;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 0.04em;
+  }
+
+  .pay-card .label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.4;
+  }
+
+  /* ── BONUS ── */
+  .bonus-section {
+    background: #0D1A33;
+    padding: 52px 28px;
+  }
+
+  .bonus-section .section-label { color: var(--accent); }
+  .bonus-section h2 { color: var(--white); }
+
+  .bonus-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .bonus-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255,255,255,0.06);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.5;
+  }
+
+  .bonus-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: #0D1A33;
+    font-size: 12px;
+    font-weight: 900;
+    padding: 3px 8px;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+
+  /* ── FOOTER CTA ── */
+  .footer-cta {
+    background: var(--white);
+    padding: 52px 28px 60px;
+    text-align: center;
+  }
+
+  .footer-cta h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .footer-cta p {
+    font-size: 14px;
+    color: #5A6A8A;
+    margin-bottom: 32px;
+    line-height: 1.75;
+  }
+
+  .cta-btn-dark {
+    display: block;
+    width: 100%;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    text-align: center;
+    padding: 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: transform 0.15s;
+    box-shadow: 0 6px 24px rgba(21,101,230,0.35);
+  }
+  .cta-btn-dark:active { transform: scale(0.97); }
+
+  .footer-note {
+    margin-top: 16px;
+    font-size: 12px;
+    color: var(--gray);
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-brand">簡訊設計 · SIMPLE INFO</div>
+
+  <div class="hero-badge">NOW HIRING</div>
+
+  <h1 class="hero-title">
+    把創意變流量，<br>
+    <em>我們正在找你。</em>
+  </h1>
+
+  <p class="hero-sub">
+    行銷社群編輯｜全遠端彈性協作<br>
+    不用是行銷大神，只要懂社群梗、愛網購、夠有才。
+  </p>
+
+  <a href="https://lin.ee/NKjbdXP" class="cta-btn">
+    立即應徵 →
+  </a>
+</section>
+
+<!-- ── WHAT YOU DO ── -->
+<section style="padding: 52px 16px;">
+  <div class="what">
+    <div class="section-label">你會做的事</div>
+    <h2>腦袋裡的鬼靈精怪，<br>就是你的武器</h2>
+    <p>發廣告不是對著螢幕發呆，而是一份讓你把創意轉化為全台大眾流量的任務。</p>
+    <ul class="task-list">
+      <li>
+        <span class="task-icon">🎯</span>
+        <span>發想 5.5、6.6 或月中好物祭等大促創意主題</span>
+      </li>
+      <li>
+        <span class="task-icon">✍️</span>
+        <span>撰寫 Threads 廢文、IG 質感開箱與 FB 促銷文案</span>
+      </li>
+      <li>
+        <span class="task-icon">📊</span>
+        <span>觀察點擊反應，玩出最受歡迎的文字風格</span>
+      </li>
+      <li>
+        <span class="task-icon">🖼️</span>
+        <span>把枯燥優惠資訊排版成讓人想點進去的視覺圖文</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── BRAND NOTE ── -->
+<section style="padding: 28px 28px 52px;">
+  <p>我們提供品牌語氣指導與數據反饋，讓你的創意不只是熱情，更是實打實的口袋收入。</p>
+</section>
+
+<!-- ── PAY ── -->
+<section class="pay-section">
+  <div class="section-label">工作模式與待遇</div>
+  <h2>彈性遠端，<br>實打實的收入</h2>
+  <div class="pay-grid">
+    <div class="pay-card">
+      <div class="num">NT$250</div>
+      <div class="label">每小時基本時薪</div>
+    </div>
+    <div class="pay-card">
+      <div class="num">8–15</div>
+      <div class="label">每週工作小時數</div>
+    </div>
+    <div class="pay-card">
+      <div class="num">100%</div>
+      <div class="label">全遠端彈性協作</div>
+    </div>
+    <div class="pay-card">
+      <div class="num">勞健保</div>
+      <div class="label">＋專案津貼</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BONUS ── -->
+<section class="bonus-section">
+  <div class="section-label">✨ 加薪模式</div>
+  <h2 style="color:white;">表現越好，<br>賺得越多</h2>
+  <ul class="bonus-list">
+    <li>
+      <span class="bonus-tag">+500</span>
+      每組高質感圖文排版完成，即加發獎金
+    </li>
+    <li>
+      <span class="bonus-tag">+500起</span>
+      產出爆款話題企劃，跳級獎勵不設上限
+    </li>
+    <li>
+      <span class="bonus-tag">快速升薪</span>
+      高效率表現解鎖加薪機會
+    </li>
+  </ul>
+</section>
+
+<!-- ── FOOTER CTA ── -->
+<section class="footer-cta">
+  <h2>讓你的靈感，<br>在全台螢幕中發光</h2>
+  <p>加入簡訊設計，<br>一起做出有趣又有成就感的事。</p>
+  <a href="https://lin.ee/NKjbdXP" class="cta-btn-dark">
+    立即應徵 →
+  </a>
+  <p class="footer-note">點擊後將跳轉至 LINE 應徵頁面</p>
+</section>
+
+</body>
+</html>
